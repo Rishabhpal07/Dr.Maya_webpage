@@ -1,6 +1,17 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { DM_Sans } from "next/font/google";
+import Header from "./components/Header";
+import Footer from "./components/Fotter";
+
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  variable: "--font-dm-sans",
+  weight: ["400", "500", "600", "700"],
+});
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,9 +36,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${dmSans.variable} antialiased overflow-x-hidden`}
       >
         {children}
+        <Footer/>
       </body>
     </html>
   );
