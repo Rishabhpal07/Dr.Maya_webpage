@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
-## Getting Started
-
-First, run the development server:
-
-```bash
+Dr. Maya Reynolds – Therapy Practice Website (Lilac Template Redesign)
+A responsive, modern therapy practice website built with Next.js and Tailwind CSS, based on a pixel-accurate clone of the Lilac Squarespace template and fully redesigned using the profile of an imaginary therapist, Dr. Maya Reynolds, PsyD.
+This project demonstrates:
+UI replication accuracy
+Thoughtful redesign and theming
+Real-world content adaptation
+Responsive layout and modern frontend practices
+✨ Project Overview
+The project was completed in three phases:
+UI Clone (Accuracy Test)
+Recreated the layout, spacing, structure, and responsiveness of the Lilac Squarespace template.
+Focused on grid systems, section hierarchy, and responsive behavior.
+Redesign for Dr. Maya Reynolds
+Replaced all copy with content derived from Dr. Maya Reynolds’ (imaginary) therapist profile.
+Introduced a new color palette and typography.
+Updated all sections: Hero, About, Specialties, FAQs, Blog, Contact, and Footer.
+Ensured consistent spacing, colors, and visual hierarchy across the site.
+Custom Section – “Our Office”
+Added a brand-new section highlighting the therapy office environment.
+Focused on warmth, privacy, and a calming atmosphere.
+Integrated seamlessly with the existing design system.
+🖥️ Features
+Fully responsive (desktop, tablet, mobile)
+Mobile-friendly navbar with hamburger menu
+Reusable components
+Tailwind CSS theming and utility-first styling
+SEO-friendly, location-based copy (Santa Monica, CA)
+Interactive FAQ accordion
+Blog listing layout with editorial-style imagery
+Clean, minimal, therapy-appropriate design
+🛠️ Tech Stack
+Next.js (App Router)
+React
+Tailwind CSS
+TypeScript
+Next/Image for optimized images
+📁 Project Structure (Simplified)
+src/
+  app/
+    page.tsx
+    blogs/
+    contacts/
+  components/
+    Header.tsx
+    SupportSection.tsx
+    FaqSection.tsx
+    ...
+public/
+  images/
+🚀 Getting Started
+1. Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+2. Install dependencies
+npm install
+3. Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. Open in browser
+http://localhost:3000
+📸 Screens / Pages
+Home (Hero, About, Specialties, Support, FAQs, Office, CTA)
+Blog Listing Page
+Contact / Booking Page
+Responsive Mobile Navigation
